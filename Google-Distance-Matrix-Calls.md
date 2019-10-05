@@ -1,0 +1,2 @@
+* Fetching trip distance: `https://maps.googleapis.com/maps/api/distancematrix/json?mode=transit&transit_mode=rail&depature_time=1570107600&origins=Copenhagen+Central+Station&destinations=Zurich+HB&key=YOURSECRETAPIKEY`
+* Resolving LONG/LAT: `https://maps.googleapis.com/maps/api/distancematrix/json?mode=transit&transit_mode=rail&depature_time=1570107600&origins=Copenhagen+Central+Station&destinations=Zurich+HB&key=YOURSECRETAPIKEY`
