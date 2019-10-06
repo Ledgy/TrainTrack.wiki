@@ -8,6 +8,10 @@ meteor --port 27016
 
 ----
 
+To have DB URI and name properly exported checkout [Environment Setup](https://github.com/Ledgy/TrainTrack#environment) step.
+
+----
+
 To reset fixtures in development, run this GraphQL query in the playground:
 
 ```
