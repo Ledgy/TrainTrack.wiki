@@ -5,3 +5,13 @@ In alternative, one can run meteor on port `27016` which will run a mongo instan
 ```
 meteor --port 27016
 ```
+
+----
+
+To reset fixtures in development, run this GraphQL query in the playground:
+
+```
+{
+  reloadFixtures
+}
+```
