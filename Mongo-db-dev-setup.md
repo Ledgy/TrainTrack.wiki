@@ -12,7 +12,7 @@ meteor --port 27016
 
 ----
 
-To reset fixtures in development, run this GraphQL query in the playground:
+To reset fixtures in development, run this GraphQL query in the playground ([Link to playground](http://localhost:34567/.netlify/functions/graphql)):
 
 ```
 {
